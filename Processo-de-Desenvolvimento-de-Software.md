@@ -1,24 +1,26 @@
 # PDS do Sistema de Monitoria do IFPB
 
-* RUP
-* Scrum
-...
+* O PDS do software será dividido em 9 disciplinas do **RUP** alocadas em ciclos de iteração baseados em **Scrum**.
+* As disciplinas são: _Modelagem de Negócios, Requisitos, Análise e Projeto, Implementação, Testes, Implantação, Gerência de Configuração, Gerência de Projeto e Ambiente_.
+* Os conceitos Scrum utilizados serão: _Product Backlog, Sprint Backlog, Reunião de início da sprint, Reuniões diárias, Reunião de encerramento da sprint_.
 
 # Fluxograma do PDS
 ...
 
-# Atividades por Disciplina do RUP
+# Atividades do PDS por Disciplina do RUP
 
-* [GERÊNCIA DE PROJETO](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
+### [GERÊNCIA DE PROJETO](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
 
-* MODELAGEM DE NEGÓCIOS
+### [AMBIENTE](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Home)
+
+###  MODELAGEM DE NEGÓCIOS
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
 |Elaborar User Stories          |Durante a pré-release do projeto     |Elaborar de acordo com template de User Stories disponível na pasta do projeto no Google Drive    | Time           |
 
 
-* Requisitos
+### REQUISITOS
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
@@ -28,7 +30,7 @@
 |Estimar Tempo       |Após seleção do Sprint Backlog | ...    | Gerente           |
 
 
-* Análise e Projeto
+### ANÁLISE E PROJETO
 
 |Atividade                      |Quando                               |Como                  | Responsável   |
 |-------------------------------|-------------------------------------|----------------------|---------------|
@@ -36,7 +38,7 @@
 |Elaborar diagrama de classe    |Após elaborar diagrama ER            |Elaborar diagrama com a ferramenta Astah Community | Especificador          |
 
 
-* Implementação
+### IMPLEMENTAÇÃO
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
@@ -45,7 +47,7 @@
 |Submeter alteração           |Após testar requisito codificado      | Subir alteração para repositório, ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"            |Desenvolvedor |
 
 
-* Testes
+### TESTES
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
@@ -53,17 +55,15 @@
 |Realizar testes automatizados  |Após testes de integração | Testar utilizando o Selenium | Testador           |
 
 
-* Gerência de Configuração
-
-|Atividade                      |Quando                               |Como                  | Responsável|
-|-------------------------------|-------------------------------------|----------------------|------------|
-|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, Ver guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
-
-
-* Implantação
+### IMPLANTAÇÃO
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
 |Homologação                    |Após a integração no repositório |Colocar sistema em produção    | Gerente de configuração|
 
 
+### GERÊNCIA DE CONFIGURAÇÃO
+
+|Atividade                      |Quando                               |Como                  | Responsável|
+|-------------------------------|-------------------------------------|----------------------|------------|
+|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, Ver guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
