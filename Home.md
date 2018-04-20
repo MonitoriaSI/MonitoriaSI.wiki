@@ -8,6 +8,13 @@
 * José Ricardo
 * Talitha
 
+# Macro Papeis
+* Gerente de Projeto
+* Gerente de Configuração
+* Especificador
+* Desenvolvedor
+* Testador
+
 # Orientações Gerais
 * Linguagem utilizada: Ruby
 * Framework: Rails
