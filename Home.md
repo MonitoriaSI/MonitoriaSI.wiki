@@ -8,7 +8,7 @@
 * José Ricardo
 * Talitha
 
-# Macro Papeis
+# Papeis
 * Gerente de Projeto
 * Gerente de Configuração
 * Especificador
