@@ -18,10 +18,10 @@
 * Scrum Master
 
 # Orientações Gerais
-* Linguagem utilizada: Ruby
-* Framework: Rails
-* SGBD:
-* Box vagrant: 
+* Linguagem utilizada: Ruby 2.4
+* Framework: Rails 5.2
+* SGBD: PostgreSQL
+* Box Vagrant com Ruby, Rails, Linux 
 * Editor de código: Sublime Text 3
 * Ambientes: Asana (Gerenciamento), Drive (Templates), GitHub (Desenvolvimento)
 * Ferramenta de Comunicação: Slack
