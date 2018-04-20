@@ -9,11 +9,11 @@
 * Talitha
 
 # Papeis
-* Gerente de Projeto
-* Gerente de Configuração
-* Especificador
-* Desenvolvedor
-* Testador
+* [Gerente de Projeto](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
+* [Gerente de Configuração](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Vers%C3%A3o#atividades-do-gerente-de-configura%C3%A7%C3%A3o)
+* [Especificador](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Processo-de-Desenvolvimento-de-Software#an%C3%81lise-e-projeto)
+* [Desenvolvedor](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Vers%C3%A3o#atividades-do-desenvolvedor)
+* [Testador](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Vers%C3%A3o#atividades-do-testador)
 
 # Orientações Gerais
 * Linguagem utilizada: Ruby
