@@ -66,4 +66,4 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
-|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, Ver guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
+|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, [ver guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
