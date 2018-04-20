@@ -14,6 +14,8 @@
 * [Especificador](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Processo-de-Desenvolvimento-de-Software#an%C3%81lise-e-projeto)
 * [Desenvolvedor](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Vers%C3%A3o#atividades-do-desenvolvedor)
 * [Testador](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Vers%C3%A3o#atividades-do-testador)
+* Product Owner
+* Scrum Master
 
 # Orientações Gerais
 * Linguagem utilizada: Ruby
