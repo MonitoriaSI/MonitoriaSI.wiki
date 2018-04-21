@@ -1,4 +1,4 @@
-* O PDS do software será dividido em 9 disciplinas do **RUP** alocadas em ciclos de iteração baseados em **Scrum**.
+* O PDS do software será dividido em 9 disciplinas do **RUP** alocadas em ciclos de iteração de 15 dias baseados em **Scrum**.
 * As disciplinas são: _Modelagem de Negócios, Requisitos, Análise e Projeto, Implementação, Testes, Implantação, Gerência de Configuração, Gerência de Projeto e Ambiente_.
 * Os conceitos Scrum utilizados serão: _Product Backlog, Sprint Backlog, Reunião de início da sprint, Reuniões diárias, Reunião de encerramento da sprint_.
 
