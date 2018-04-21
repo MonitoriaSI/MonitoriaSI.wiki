@@ -1,4 +1,5 @@
 * Este guia tem como objetivo mostrar o processo adotado pela equipe para controle de versão e de bugs do software.
+* As atividades desta seção serão desempenhadas pelo Desenvolvedor, Testador e Gerente de Configuração.
 
 
 # Cadastrar Issues no Repositório
