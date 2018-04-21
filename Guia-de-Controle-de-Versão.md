@@ -1,3 +1,6 @@
+* Este guia tem como objetivo mostrar o processo adotado pela equipe para controle de versão e de bugs do software.
+
+
 # Cadastrar Issues no Repositório
 * Após priorização de requisitos, o **Gerente de Projeto** irá cadastrá-los como issues no repositório seguindo o padrão a seguir: 
 
