@@ -29,7 +29,7 @@
 |Elaborar product backlog       |Após elaboração das User Stories |Colocar cada requisito como uma atividade no projeto "Product Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601782/list)    | Gerente           |
 |Priorizar itens do product backlog       |Após reunião de início da Sprint |Colocar a TAG "Prioridade" em ordem de maior prioridade para menor no projeto "Product Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601782/list)     | Time          |
 |Documentar sprint backlog       |Após priorização de itens do PB |Colocar cada requisito como uma atividade no projeto "Sprint Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601777/list) em ordem de maior prioridade para menor; Colocar como uma Issue no GITHUB, seguir a formatação do [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão)    | Gerente           |
-|Estimar Tempo       |Após seleção do Sprint Backlog | Realizar estimativa através de Planning Poker    | Gerente           |
+|Estimar Tempo       |Após seleção do Sprint Backlog | Realizar estimativa através de Planning Poker, justificando quando houver valores discrepantes    | Gerente/Time           |
 
 
 ### ANÁLISE E PROJETO
