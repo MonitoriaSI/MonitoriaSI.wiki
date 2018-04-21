@@ -2,9 +2,9 @@
 * As disciplinas são: _Modelagem de Negócios, Requisitos, Análise e Projeto, Implementação, Testes, Implantação, Gerência de Configuração, Gerência de Projeto e Ambiente_.
 * Os conceitos Scrum utilizados serão: _Product Backlog, Sprint Backlog, Reunião de início da sprint, Reuniões diárias, Reunião de encerramento da sprint_.
 
-**Observações**
-* As atividades desta seção serão desempenhadas pelo time.
-* Todos os templates estão contidos na pasta do drive "PROJETO DEPS" compartilhada com os membros do time.
+> **Observações**
+> * As atividades desta seção serão desempenhadas pelo time.
+> * Todos os templates estão contidos na pasta do drive "PROJETO DEPS" compartilhada com os membros do time.
 
 # Fluxograma do PDS
 ...
