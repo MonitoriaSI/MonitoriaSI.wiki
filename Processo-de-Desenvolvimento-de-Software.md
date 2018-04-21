@@ -26,9 +26,9 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
-|Elaborar product backlog       |Antes da reunião de início da Sprint |Colocar cada requisito como uma atividade no projeto "Product Backlog" do Workspace "DEPS" da ferramenta Asana    | Gerente           |
-|Priorizar itens do product backlog       |Após reunião de início da Sprint |Colocar a TAG "Prioridade" em ordem de maior prioridade para menor no projeto "Product Backlog" do Workspace "DEPS" da ferramenta Asana    | Especificador           |
-|Selecionar sprint backlog       |Após priorização de itens do PB |Colocar cada requisito como uma atividade no projeto "Sprint Backlog" do Workspace "DEPS" da ferramenta Asana em ordem de maior prioridade para menor; Colocar como uma Issue no GITHUB, seguir a formatação do [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão)    | Gerente           |
+|Elaborar product backlog       |Após elaboração das User Stories |Colocar cada requisito como uma atividade no projeto "Product Backlog" do Workspace "DEPS" da ferramenta Asana    | Gerente           |
+|Priorizar itens do product backlog       |Após reunião de início da Sprint |Colocar a TAG "Prioridade" em ordem de maior prioridade para menor no projeto "Product Backlog" do Workspace "DEPS" da ferramenta Asana    | Time          |
+|Documentar sprint backlog       |Após priorização de itens do PB |Colocar cada requisito como uma atividade no projeto "Sprint Backlog" do Workspace "DEPS" da ferramenta Asana em ordem de maior prioridade para menor; Colocar como uma Issue no GITHUB, seguir a formatação do [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão)    | Gerente           |
 |Estimar Tempo       |Após seleção do Sprint Backlog | ...    | Gerente           |
 
 
@@ -36,7 +36,7 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável   |
 |-------------------------------|-------------------------------------|----------------------|---------------|
-|Elaborar diagrama ER           |Após a seleção do Sprint Backlog     |Elaborar diagrama com a ferramenta ...| Especificador          |
+|Elaborar diagrama ER           |Após a elaboração do Product Backlog |Elaborar diagrama com a ferramenta DB Designer | Especificador        |
 |Elaborar diagrama de classe    |Após elaborar diagrama ER            |Elaborar diagrama com a ferramenta Astah Community | Especificador          |
 
 
@@ -44,7 +44,7 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
-|Codificar requisitos           |Após o especificador elaborar diagrama de classes |Ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Desenvolvedor           |
+|Codificar requisitos           |Após a equipe estimar o tempo dos requisitos |Ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Desenvolvedor           |
 |Realizar testes unitários          |Após codificar requisito |Testar requisito codificado  | Desenvolvedor           |
 |Submeter alteração           |Após testar requisito codificado      | Subir alteração para repositório, ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"            |Desenvolvedor |
 
@@ -53,6 +53,7 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
+|Elaborar roteiro de testes     |Após Documentar sprint backlog       |Elaborar de acordo com template de Roteiro de Testes disponível na pasta do projeto no Google Drive |
 |Realizar testes de integração  |Após alteração no repositório |Ver [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Testador           |
 |Realizar testes automatizados  |Após testes de integração | Testar utilizando o Selenium | Testador           |
 
