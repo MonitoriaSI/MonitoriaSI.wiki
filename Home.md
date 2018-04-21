@@ -2,11 +2,11 @@
 Este ambiente tem como objetivo compartilhar informações sobre o Gerenciamento do Projeto e o Processo de Desenvolvimento de Software adotado.
 
 # Equipe
-* Alexandre
-* Aluísio
-* José Raimundo
-* José Ricardo
-* Talitha
+* [Alexandre](netxande)
+* [Aluísio](aluisiolins)
+* [José Raimundo](joseraimundo)
+* [José Ricardo](zevatron)
+* [Talitha](talithamedeiros)
 
 # Papeis
 * [Gerente de Projeto](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
@@ -22,6 +22,7 @@ Este ambiente tem como objetivo compartilhar informações sobre o Gerenciamento
 * Framework: Rails 5.2
 * SGBD: PostgreSQL
 * Box Vagrant com Ruby, Rails, Linux 
+* Hospedagem: King Host
 * Editor de código: Sublime Text 3
 * Ambientes: Asana (Gerenciamento), Drive (Templates), GitHub (Desenvolvimento)
 * Ferramenta de Comunicação: Slack
