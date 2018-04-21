@@ -2,11 +2,11 @@
 Este ambiente tem como objetivo compartilhar informações sobre o Gerenciamento do Projeto e o Processo de Desenvolvimento de Software adotado.
 
 # Equipe
-* [Alexandre](netxande)
-* [Aluísio](aluisiolins)
-* [José Raimundo](joseraimundo)
-* [José Ricardo](zevatron)
-* [Talitha](talithamedeiros)
+* [Alexandre](https://github.com/netxande)
+* [Aluísio](https://github.com/aluisiolins)
+* [José Raimundo](https://github.com/joseraimundo)
+* [José Ricardo](https://github.com/zevatron)
+* [Talitha](https://github.com/talithamedeiros)
 
 # Papeis
 * [Gerente de Projeto](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
