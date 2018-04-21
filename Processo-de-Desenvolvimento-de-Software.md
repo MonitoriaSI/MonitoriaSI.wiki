@@ -53,7 +53,7 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
-|Elaborar roteiro de testes     |Após Documentar sprint backlog       |Elaborar de acordo com template de Roteiro de Testes disponível na pasta do projeto no Google Drive |
+|Elaborar roteiro de testes     |Após Documentar sprint backlog       |Elaborar de acordo com template de [Roteiro de Testes](https://docs.google.com/document/d/1eRjrWvFrk0n9pNHKRwJMYa_k7XCXkrnOj_QP_xy9pz0/edit?usp=sharing) disponível na pasta do projeto no Google Drive | Testador |
 |Realizar testes de integração  |Após alteração no repositório |Ver [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Testador           |
 |Realizar testes automatizados  |Após testes de integração | Testar utilizando o Selenium | Testador           |
 
