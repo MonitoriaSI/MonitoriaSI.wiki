@@ -1,5 +1,5 @@
 # Objetivo
-Este ambiente tem como objetivo compartilhar informações sobre o Gerenciamento do Projeto e o Processo de Desenvolvimento de Software adotado.
+Este ambiente tem como objetivo compartilhar informações sobre o Gerenciamento do Projeto e o Processo de Desenvolvimento de Software adotado na aplicação Monitoria.
 
 # Equipe
 * [Alexandre](https://github.com/netxande)
