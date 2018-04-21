@@ -6,6 +6,7 @@
 * Após priorização de requisitos, o **Gerente de Projeto** irá cadastrá-los como issues no repositório seguindo o padrão a seguir: 
 
 **RF_XX - Nome do Requisito**
+
 **RNF_XX - Nome do Requisito**
 
 * Atribuirá a issue ao desenvolvedor responsável pela codificação (Assignee).
