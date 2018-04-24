@@ -20,7 +20,7 @@
 |Elaborar Gráfico de Gantt     | Tempo    |Após a definição do Escopo | Será feito em plugin através da ferramenta Asana            |
 |Criar EAP           | Escopo    |Após a elaboração do Gráfico de Gantt |Será feito em Documento na pasta "Projeto DEPS" do drive    |
 |Definir sequenciamento das atividades  | Tempo    |Após a EAP |Será feito em Documento na pasta "Projeto DEPS" do drive    |
-|Gerenciar riscos  | Riscos    |Após definir sequenciamento das atividades  |Será feito em Documento na pasta "Projeto DEPS" do drive    |
+|Gerenciar riscos  | Riscos    |Após definir sequenciamento das atividades  |Seguir o [Guia de riscos](Guia-de-gerenciameto- de-riscos)    |
 
 
 ### EXECUÇÃO
