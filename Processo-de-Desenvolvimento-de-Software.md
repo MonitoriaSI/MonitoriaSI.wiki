@@ -7,7 +7,7 @@
 > * Todos os templates estão contidos na pasta do drive "PROJETO DEPS" compartilhada com os membros do time.
 
 # Fluxograma do PDS
-[Visualize o fluxograma do PDS](https://drive.google.com/open?id=1Il5SviP0xZAvisy32FQeU_ep4_sHQ912)
+[Visualize o fluxograma do PDS](https://drive.google.com/open?id=1e6VmRIebEj7axCmSuujtRlGRYJN-STdRYzhZHBd6mMs)
 
 # Atividades do PDS por Disciplina do RUP
 
