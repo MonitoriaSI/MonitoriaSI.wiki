@@ -59,6 +59,11 @@
 |Realizar testes de integração  |Após alteração no repositório |Ver [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Testador           |
 |Realizar testes automatizados  |Após testes de integração | Testar utilizando o Selenium | Testador           |
 
+### GERÊNCIA DE CONFIGURAÇÃO
+
+|Atividade                      |Quando                               |Como                  | Responsável|
+|-------------------------------|-------------------------------------|----------------------|------------|
+|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, ver [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
 
 ### IMPLANTAÇÃO
 
@@ -68,9 +73,3 @@
 |Feedback do cliente para o time | Após o sistema ser implantado no servidor de homologação | Time recebe aprovação da versão e realiza os ajustes, se necessário | Gerente|
 |Produção   |   Após os ajustes realizados e implementados  |   Colocar sistema no servidor de produção  | Gerente|
 Criar Tags | Após o sistema ser implantado no servidor |   Registar Tag no repositório indicando a versão entregue para o clinte | Gerente |
-
-### GERÊNCIA DE CONFIGURAÇÃO
-
-|Atividade                      |Quando                               |Como                  | Responsável|
-|-------------------------------|-------------------------------------|----------------------|------------|
-|Realizar integração            |Após testes aprovados pelo testador  |Aceitar submissões no repositório, ver [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"    | Gerente de Configuração           |
