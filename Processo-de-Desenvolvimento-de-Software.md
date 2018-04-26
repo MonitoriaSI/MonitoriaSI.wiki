@@ -19,8 +19,8 @@
 
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
-|Elaborar User Stories          |Durante a pré-release do projeto     |Elaborar de acordo com [template de User Stories](https://docs.google.com/document/d/1DARONJzpQ6sA9K893-V75Yu_X0zox0g7jHeAuP_pT_o/edit?usp=sharing) disponível na pasta do projeto no Google Drive    | Time           |
-|Refinar User Stories	|Durante a pré-release do projeto	|Documentar nas User Stories os critérios de aceitação ao nível do negócio detalhando o comportamento e restrições| Time|
+|Elaborar User Stories          |Durante a pré-release do projeto     |Elaborar de acordo com [template de User Stories](https://docs.google.com/document/d/1DARONJzpQ6sA9K893-V75Yu_X0zox0g7jHeAuP_pT_o/edit?usp=sharing) disponível na pasta do projeto no Google Drive    | Especificador           |
+|Refinar User Stories	|Durante a pré-release do projeto	|Documentar nas User Stories os critérios de aceitação ao nível do negócio detalhando o comportamento e restrições| Especificador|
 
 
 ### REQUISITOS
@@ -28,7 +28,7 @@
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
 |Elaborar product backlog       |Após o refinamento das User Stories |Colocar cada requisito como uma atividade no projeto "Product Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601782/list)    | Gerente           |
-|Priorizar itens do product backlog       |Após reunião de início da Sprint |Colocar a TAG "Prioridade" em ordem de maior prioridade para menor no projeto "Product Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601782/list)     | Time          |
+|Priorizar itens do product backlog       |Após reunião de início da Sprint |Colocar a TAG "Prioridade" em ordem de maior prioridade para menor no projeto "Product Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601782/list)     | Gerente          |
 |Documentar sprint backlog       |Após priorização de itens do PB |Colocar cada requisito como uma atividade no projeto "Sprint Backlog" do Workspace "DEPS" da ferramenta [Asana](https://app.asana.com/0/633884533601777/list) em ordem de maior prioridade para menor; Colocar como uma Issue no GITHUB, seguir a formatação do [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão)    | Gerente           |
 |Estimar Tempo       |Após seleção do Sprint Backlog | Realizar estimativa com o time através de Planning Poker, justificando quando houver valores discrepantes    | Gerente           |
 
@@ -39,7 +39,7 @@
 |-------------------------------|-------------------------------------|----------------------|---------------|
 |Elaborar diagrama ER           |Após a elaboração do Product Backlog |Elaborar diagrama com a ferramenta DB Designer | Especificador        |
 |Elaborar diagrama de classe    |Após elaborar diagrama ER            |Elaborar diagrama com a ferramenta Astah Community | Especificador          |
-|Elaborar arquitetura	|Aṕos modelagem e análise | Descrever linguagens/tecnologias que serão usadas para sustentar o sistema em produção econtrando as justificativas necessárias para utilização das mesmas| Time   |
+|Elaborar arquitetura	|Aṕos modelagem e análise | Descrever linguagens/tecnologias que serão usadas para sustentar o sistema em produção econtrando as justificativas necessárias para utilização das mesmas | Gerente de Configuração   |
 
 
 ### IMPLEMENTAÇÃO
