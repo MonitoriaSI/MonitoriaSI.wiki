@@ -11,7 +11,7 @@
 
 # Atividades do PDS por Disciplina do RUP
 
-### [GERÊNCIA DE PROJETO](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Gerenciamento-com-PMBOK)
+### [GERÊNCIA DE PROJETO](https://github.com/talithamedeiros/MonitoriaSI/wiki/Gerenciamento-do-Projeto)
 
 ### [AMBIENTE](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Home)
 
