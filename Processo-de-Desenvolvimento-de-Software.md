@@ -47,7 +47,6 @@
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
 |Codificar requisitos           |Após a equipe estimar o tempo dos requisitos |Ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Desenvolvedor           |
-|Realizar testes unitários          |Após codificar requisito |Testar requisito codificado  | Desenvolvedor           |
 |Submeter alteração           |Após testar requisito codificado      | Subir alteração para repositório, ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"            |Desenvolvedor |
 
 
