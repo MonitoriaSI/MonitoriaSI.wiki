@@ -47,6 +47,7 @@
 |Atividade                      |Quando                               |Como                  | Responsável|
 |-------------------------------|-------------------------------------|----------------------|------------|
 |Codificar requisitos           |Após a equipe estimar o tempo dos requisitos |Ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"     | Desenvolvedor           |
+|Codificar em pares  |  Dificuldades em codificar requisitos individualmente | Programadores devem se reunir em pares e codificar o requisito juntos | Desenvolvedor |
 |Submeter alteração           |Após testar requisito codificado      | Subir alteração para repositório, ver o [Guia de Controle de Versão](https://github.com/talithamedeiros/MonitoriaIFPB/wiki/Guia-de-Controle-de-Versão), item "Controle de Bugs"            |Desenvolvedor |
 
 
